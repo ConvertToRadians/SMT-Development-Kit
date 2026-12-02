@@ -1,0 +1,6 @@
+name: SMT_Developer_Kit
+version: '${version}'
+
+main: io.github.converttoradians.sMT_Developer_Kit.SMT_Developer_Kit
+api-version: '26.2'
+load: POSTWORLD
